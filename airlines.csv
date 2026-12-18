@@ -1,0 +1,13 @@
+airline_id,airline_name,country,fleet_size
+AL01,IndiGo,India,350
+AL02,Air India,India,120
+AL03,Emirates,UAE,260
+AL04,Singapore Airlines,Singapore,130
+AL05,SpiceJet,India,75
+AL06,Vistara,India,70
+AL07,Qatar Airways,Qatar,250
+AL08,Etihad Airways,UAE,95
+AL09,Lufthansa,Germany,300
+AL10,British Airways,UK,250
+AL11,Akasa Air,India,25
+AL12,Thai Airways,Thailand,80

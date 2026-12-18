@@ -1,0 +1,21 @@
+airport_id,airport_name,city,country,iata_code
+AP01,Indira Gandhi Intl,Delhi,India,DEL
+AP02,Chhatrapati Shivaji Intl,Mumbai,India,BOM
+AP03,Kempegowda Intl,Bengaluru,India,BLR
+AP04,Chennai Intl,Chennai,India,MAA
+AP05,Rajiv Gandhi Intl,Hyderabad,India,HYD
+AP06,Netaji Subhas Chandra Bose Intl,Kolkata,India,CCU
+AP07,Cochin Intl,Kochi,India,COK
+AP08,Coimbatore Intl,Coimbatore,India,CJB
+AP09,Manohar Intl,Goa,India,GOI
+AP10,Sardar Vallabhbhai Patel Intl,Ahmedabad,India,AMD
+AP11,Dubai Intl,Dubai,UAE,DXB
+AP12,Zayed Intl,Abu Dhabi,UAE,AUH
+AP13,Hamad Intl,Doha,Qatar,DOH
+AP14,Changi,Singapore,Singapore,SIN
+AP15,Suvarnabhumi,Bangkok,Thailand,BKK
+AP16,Heathrow,London,UK,LHR
+AP17,Frankfurt Airport,Frankfurt,Germany,FRA
+AP18,Kuala Lumpur Intl,Kuala Lumpur,Malaysia,KUL
+AP19,John F. Kennedy Intl,New York,USA,JFK
+AP20,Kingsford Smith,Sydney,Australia,SYD
